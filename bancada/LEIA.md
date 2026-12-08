@@ -55,7 +55,3 @@ export BANCADA_LIBS=$HOME/.local/lib/chromium-deps
 ```
 Quando `BANCADA_LIBS` está definida, o `rodar.mjs` a junta ao `LD_LIBRARY_PATH` só do navegador (Playwright e Lighthouse).
 Lighthouse e Playwright usam o `chrome-headless-shell` do Playwright (ou o binário de `CHROME_PATH`, se definido). Sem a variável, roda normal.
-
-## Prévia na VPS
-`bin/publicar-previa` gera com `--previa` e envia por rsync para `/var/www/alldevs-previa/` (https://alldevs.docaio.com.br/, noindex).
-`bin/publicar-previa --ensaio` (ou `DRY=1`) gera, valida e só imprime o rsync, sem rede. Recusa qualquer destino fora de `/var/www/alldevs-previa/`.

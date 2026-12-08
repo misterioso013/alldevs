@@ -44,7 +44,6 @@ python3 fonte/gerar.py                  # reescreve a saída na raiz do repo
 python3 -m unittest discover -s fonte/testes -t fonte
 python3 fonte/checar.py                 # regras do projeto sobre a saída (rc 0 = limpo)
 python3 fonte/gerar.py --previa --saida <pasta-fora-do-repo>   # prévia com noindex
-bin/publicar-previa [--ensaio]         # envia a prévia à VPS (alldevs.docaio.com.br); --ensaio não toca na rede
 ```
 
 Depois de gerar, `git diff` precisa ficar limpo (a saída é determinística).

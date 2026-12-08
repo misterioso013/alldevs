@@ -4,3 +4,8 @@ dist-previa/
 bancada/node_modules/
 bancada/relatorios/*/*.png
 bancada/relatorios/**/*.png
+
+# ficam só na máquina (deploy e relatórios internos)
+bin/publicar-previa
+bancada/relatorios/
+docs/superpowers/
